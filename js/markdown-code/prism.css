@@ -27,7 +27,9 @@ th {
 .md pre {
 	background: none;
 	font-family: var(--font-mono);
-	font-size: var(--text-sm);
+	/* Inherit so code matches the surrounding text size in every context
+	   (14px in Markdown prose, 16px in Chatbot messages). See #11953. */
+	font-size: inherit;
 
 	text-align: left;
 	white-space: pre;
